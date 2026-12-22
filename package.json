@@ -1,0 +1,25 @@
+{
+  "name": "jelly-study",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:physics": "vite-node tests/physics.ts",
+    "test:e2e": "for f in desktop:touch desktop:edit desktop:limit mobile:touch mobile:edit mobile:limit nogpu; do node tests/e2e.mjs $f || exit 1; done"
+  },
+  "dependencies": {
+    "@fontsource-variable/outfit": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-node": "^6.0.0",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
